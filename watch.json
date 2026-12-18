@@ -1,0 +1,26 @@
+{
+  "title": "Public AI Watch",
+  "mode": "government",
+  "topic": "Disclosed public-sector use of automated decision systems in federal Canada and Ontario, especially decisions about eligibility, enforcement, triage, or service access.",
+  "lookback_days": 30,
+  "feeds": [
+    {
+      "name": "Government of Canada news",
+      "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?sort=publishedDate&orderBy=desc&pick=100&format=atom"
+    },
+    {
+      "name": "Ontario Newsroom",
+      "url": "https://news.ontario.ca/newsroom/en/rss/allnews.rss"
+    }
+  ],
+  "sources": [
+    "https://open.canada.ca/data/en/dataset",
+    "https://search.open.canada.ca/opendata/",
+    "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/automated-decision-making.html",
+    "https://data.ontario.ca/",
+    "https://news.ontario.ca/"
+  ],
+  "who_label": "People affected",
+  "effect_label": "Effect and safeguards",
+  "instructions": "Find named projects or individual Algorithmic Impact Assessments, ministry disclosures and materially updated notices. Use the publication date or a documented substantive revision date; ignore generic updated footers. Name the responsible institution, the specific decision, system and use stage (proposal, pilot, deployed, retired, or unclear). Flag decision support versus an automated final determination, and identify human review, notice, recourse and assessed risk level if the source documents them. In who name the affected group and mark likely groups as inference. In effect distinguish observed effects from potential ones. Mark unknowns. Skip generic AI announcements, strategies and trainings that lack a specific system and public decision or public-service workflow."
+}
